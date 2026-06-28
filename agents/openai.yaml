@@ -1,0 +1,8 @@
+interface:
+  display_name: "Career Knowledge Base Builder"
+  short_description: "Build career knowledge bases and job-search assets"
+  brand_color: "#8EB4FF"
+  default_prompt: "Use $career-knowledge-base-builder to turn my resume and work records into a career knowledge base."
+
+policy:
+  allow_implicit_invocation: true
